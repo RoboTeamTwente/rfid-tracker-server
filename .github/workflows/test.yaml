@@ -6,7 +6,7 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    container: ghcr.io/astral-sh/uv:debian@sha256:68732682e3d20e29651553ee502356cc5a1464177ae565edc8d07c5a3282d1a7
+    container: ghcr.io/astral-sh/uv:debian@sha256:d07f6940710789d0850c822497626fd6b2c25faf9190edce4bea00be68460ab2
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - run: cd door_tracker && uv sync --locked --no-progress
