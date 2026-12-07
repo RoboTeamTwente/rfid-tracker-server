@@ -26,7 +26,7 @@ WORKDIR /app
 
 
 FROM base AS builder
-COPY --from=ghcr.io/astral-sh/uv:latest@sha256:a3ea1357342c1a4bf9a0c53a3deb1b55379aefa037338d8113d5771efa01774f /uv /uvx /bin/
+COPY --from=ghcr.io/astral-sh/uv:latest@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba268187a561bb27af /uv /uvx /bin/
 
 # Install native extensions compilation packages
 RUN apt-get update && apt-get install -y build-essential && apt-get clean
